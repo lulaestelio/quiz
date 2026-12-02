@@ -1,0 +1,6 @@
+{
+  "name": "Diagnóstico de Crescimento no Instagram",
+  "description": "Quiz interativo mobile-first para avaliação de perfil, nível de experiência em criação de conteúdo e faturamento no Instagram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
