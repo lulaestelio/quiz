@@ -25,12 +25,12 @@ export const CHOICE_STEPS: Record<1 | 2 | 3, ChoiceStep> = {
       {
         id: 'restriction-unfair',
         label:
-          'Sinto que somente minha conta sofre restrição e o Instagram não pune outras influenciadoras',
+          'Sinto que tudo que posto é punido e outras modelos postam livremente.',
       },
       {
         id: 'restriction-sales',
         label:
-          'Sempre que começo a vender muito minha conta é restringida e preciso recomeçar',
+          'Sempre que começo a vender muito minha conta é restringida.',
       },
       {
         id: 'stuck-revenue',
